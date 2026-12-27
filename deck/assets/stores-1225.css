@@ -1,0 +1,2 @@
+/* store cards run past the right edge; keep that out of the page width */
+#stores{overflow-x:clip}
